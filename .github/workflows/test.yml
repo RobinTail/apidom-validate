@@ -4,11 +4,11 @@ on:
   push:
     branches:
       - main
-
-  workflow_dispatch:
+  pull_request:
     branches:
       - main
-
+  workflow_dispatch:
+  
 jobs:
   test_github_action:
     runs-on: ubuntu-latest
